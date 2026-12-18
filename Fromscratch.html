@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life and Basketball</title>
+    <link rel="stylesheet" href="css/fromscratch.css">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background-color: #f2f2f2;
+            color: #222;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        header {
+            position: relative;
+            padding: 48px 16px 24px;
+            background-color: #222;
+            color: #fff;
+            text-align: center;
+        }
+
+        .header-links {
+            position: absolute;
+            top: 14px;
+            right: 20px;
+            display: flex;
+            gap: 16px;
+        }
+
+        .header-links a {
+            color: #fff;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .header-links a:hover,
+        .header-links a:focus {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 480px) {
+            .header-links {
+                right: 12px;
+                gap: 12px;
+                font-size: 14px;
+            }
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(2rem, 5vw, 3rem);
+        }
+
+        main {
+            width: min(100% - 32px, 1000px);
+            margin: 40px auto;
+        }
+
+        .basketball-story {
+            max-width: 900px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            grid-auto-rows: 1fr;
+            align-items: stretch;
+            gap: 28px;
+        }
+
+        .story-box {
+            min-width: 0;
+            padding: 28px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 16px #00000014;
+            line-height: 1.7;
+        }
+
+        .story-box h2 {
+            margin-top: 0;
+            color: #243b68;
+        }
+
+        .lessons-box {
+            margin-top: 28px;
+            padding: 28px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 16px #00000014;
+            line-height: 1.7;
+        }
+
+        .lessons-box h2 {
+            margin-top: 0;
+            color: #243b68;
+        }
+
+        .lessons-box > ol > li {
+            margin-bottom: 16px;
+        }
+
+        .lessons-box ul {
+            margin-top: 6px;
+        }
+
+        figure {
+            min-width: 0;
+            min-height: 0;
+            margin: 0;
+            overflow: hidden;
+        }
+
+        figure img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 4px 16px #00000020;
+        }
+
+        .video-container {
+            width: min(calc(100% - 32px), 560px);
+            aspect-ratio: 16 / 9;
+            margin: 0 auto 24px;
+        }
+
+        .video-container iframe {
+            display: block;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        footer {
+            padding: 20px;
+            text-align: center;
+        }
+
+        @media (max-width: 700px) {
+            .basketball-story {
+                grid-template-columns: 1fr;
+                grid-auto-rows: auto;
+            }
+
+            figure img {
+                height: auto;
+                max-height: 520px;
+                object-fit: contain;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header id="top">
+                <nav class="header-links" aria-label="Page links">
+            <a href="index.html">Portfolio Home</a>
+            <a href="webapp.html">To Wordle</a>
+        </nav>
+        <h1>Life and Basketball</h1>
+    </header>
+
+    <main>
+        <div class="story-block">
+        <section class="basketball-story" aria-label="Why basketball matters to me">
+            <article class="story-box">
+                <h2>More Than a Game</h2>
+                <p>Basketball has always meant more to me than putting a ball through a hoop. I love the energy of the game, the challenge of competing, and the feeling of working together toward a shared goal. Every practice and every game gives me a chance to learn, improve, and be part of a team.</p>
+                <p>The lessons I have learned on the court carry into the rest of my life. Basketball has taught me discipline: progress comes from showing up and putting in consistent effort. It has taught me resilience, because mistakes and missed shots are part of the game, and what matters is how I respond and keep moving forward. It has also shown me the value of communication, trust, and supporting the people around me.</p>
+                <p>Those lessons remind me that success is built one decision at a time. Whether I am facing a challenge, working with a team, or pursuing a goal, I try to bring the same focus, persistence, and respect that basketball has taught me.</p>
+            </article>
+
+            <figure>
+                <img src="assets/img/Jazz.img.PNG" alt="Basketball image from the Jazz folder">
+            </figure>
+        </section>
+        </div>
+
+        <div class="lessons-box">
+            <h2>Three Main Lessons Basketball Has Taught Me</h2>
+            <ol>
+                <li><strong>Discipline and consistency</strong>
+                    <ul>
+                        <li>Improvement comes from practicing regularly and putting in effort even when progress feels slow.</li>
+                        <li>Small, consistent actions can add up to meaningful progress toward a larger goal.</li>
+                    </ul>
+                </li>
+                <li><strong>Resilience and perseverance</strong>
+                    <ul>
+                        <li>Mistakes and setbacks are part of learning; I can reflect, adjust, and keep going.</li>
+                        <li>A missed shot or tough loss does not define me. My response and willingness to try again matter.</li>
+                    </ul>
+                </li>
+                <li><strong>Teamwork and communication</strong>
+                    <ul>
+                        <li>Good teams depend on listening, communicating clearly, and trusting one another.</li>
+                        <li>Supporting others and working toward a shared goal can accomplish more than working alone.</li>
+                    </ul>
+                </li>
+            </ol>
+        </div>
+    </main>
+
+        <div class="tableau-embed" id="viz1797467490003" style="position: relative; width: 100%; max-width: 1366px; margin: 30px auto;">
+        <noscript>
+            <a href="https://public.tableau.com/views/MichaelJordanDashboard/MJDashboard" target="_blank" rel="noopener noreferrer">
+                <img alt="Michael Jordan - The G.O.A.T." src="https://public.tableau.com/static/images/Mi/MichaelJordanDashboard/MJDashboard/1_rss.png" style="border: none; width: 100%;">
+            </a>
+        </noscript>
+        <object class="tableauViz" style="display: none;">
+            <param name="host_url" value="https%3A%2F%2Fpublic.tableau.com%2F">
+            <param name="embed_code_version" value="3">
+            <param name="site_root" value="">
+            <param name="name" value="MichaelJordanDashboard/MJDashboard">
+            <param name="tabs" value="no">
+            <param name="toolbar" value="yes">
+            <param name="static_image" value="https://public.tableau.com/static/images/Mi/MichaelJordanDashboard/MJDashboard/1.png">
+            <param name="animate_transition" value="yes">
+            <param name="display_static_image" value="yes">
+            <param name="display_spinner" value="yes">
+            <param name="display_overlay" value="yes">
+            <param name="display_count" value="yes">
+            <param name="language" value="en-US">
+        </object>
+    </div>
+    <script>
+        var divElement = document.getElementById("viz1797467490003");
+        var vizElement = divElement.getElementsByTagName("object")[0];
+        if (divElement.offsetWidth > 500) {
+            vizElement.style.width = "100%";
+            vizElement.style.height = (divElement.offsetWidth * 795 / 1366) + "px";
+        } else {
+            vizElement.style.width = "100%";
+            vizElement.style.height = "2077px";
+        }
+        var scriptElement = document.createElement("script");
+        scriptElement.src = "https://public.tableau.com/javascripts/api/viz_v1.js";
+        vizElement.parentNode.insertBefore(scriptElement, vizElement);
+    </script>
+    <p style="text-align: center;"><a href="https://public.tableau.com/views/MichaelJordanDashboard/MJDashboard" target="_blank" rel="noopener noreferrer">Open the Michael Jordan dashboard in Tableau</a></p>
+    <div class="video-block">
+        <h3>Check out this inspirational video by Michael Jordan!</h3>
+        <section class="video-container" aria-label="Basketball video">
+            <iframe src="https://www.youtube.com/embed/91A38Ljoryo?si=wAjGQQ84Un75TCBM" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </section>
+    </div>
+
+    <footer>
+        <a href="#top">Return to the top</a>
+    </footer>
+</body>
+</html>
